@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="received_files"
+        path="received_files/" />
+    <files-path
+        name="shared_staging"
+        path="shared_staging/" />
+    <cache-path
+        name="relay_files"
+        path="relay_files/" />
+</paths>

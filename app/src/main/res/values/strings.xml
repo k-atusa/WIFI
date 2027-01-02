@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WIFI</string>
+    <string name="app_tagline">Without Internet, Friends Interact</string>
+    <string name="notification_channel_session_name">Active WIFI Session</string>
+    <string name="notification_channel_session_desc">Maintains your offline nearby communication session in the background.</string>
+    <string name="notification_channel_transfers_name">Shared Files &amp; Alerts</string>
+    <string name="notification_channel_transfers_desc">Alerts when nearby friends share files in your group session.</string>
+    <string name="notification_action_open">Open</string>
+    <string name="notification_action_leave">Leave Session</string>
+</resources>
